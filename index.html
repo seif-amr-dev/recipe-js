@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's for dinner</title>
+<link rel="shortcut icon" href="./imgs/pexels-bi-ravencrow-2154273033-36065964.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    
+
+     <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top ">
+  <div class="container">
+    <a class="navbar-brand d-flex gap-2" href="#">
+        
+        <div class="for-icon d-flex justify-content-center align-items-center">
+            <i class="fa-solid fa-utensils fa-2x" style="color: white;"></i>
+        </div>
+        <div class="icon-content">
+            <h3>What's For Dinner</h3>
+            <span>our daily meal inspiration</span>
+        </div>
+        
+        </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <i class="fa-solid fa-bars  "></i>
+      
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto px-2 d-flex justify-content-center align-items-center">
+        <li class="nav-item px-2">
+          <a class="nav-link active " aria-current="page" href="#hero">
+
+
+            <i class="fa-solid fa-bookmark to-grey" style="color: #4A5565;"></i>
+
+
+
+
+
+
+          </a>
+        </li>
+    
+   
+   
+
+
+
+        <li class="nav-item">
+          <a class="nav-link" href="#offer">
+
+            <i class="fa-solid fa-clock-rotate-left " style="color: #4A5565;"></i>
+
+
+          </a>
+        </li>
+
+     
+             <li class="nav-item">
+          <a class="nav-link" href="#q">
+                        <i class="fa-solid fa-gear " style="color: #4A5565;"></i>
+
+</a>
+        </li>
+                    <li class="nav-item">
+          <a class="nav-link" href="#contact">
+
+
+            <div class="img-holder">
+                <img src="./imgs/avatar-3 (1).jpg" alt="person" class="">
+            </div>
+
+
+
+</a>
+        </li>
+        
+
+
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<section id="page">
+<div class="container">
+    <div class="card rounded-3 ">
+        <div class="row rounded-3">
+
+            <div class="col-12 col-lg-5 ">
+                <div class="img-capture position-relative">
+                  <img src="./imgs/pexels-bi-ravencrow-2154273033-36065964.jpg" alt="h" id="mealImg">
+                 
+                 <div class="img-pos d-flex justify-content-around align-items-center gap-3 position-absolute">
+                    <div class="first-col  d-flex flex-column justify-content-center align-items-center gap-1">
+ <div class="for-icons d-flex flex-column justify-content-center align-items-center">
+                        <i class="fa-solid fa-clock fa-2x" style="color: #FF6900;"></i>
+                      </div>
+
+                      <p>prep time</p>
+                      <h3 id="prepTime">15 min</h3>
+                    </div>
+                    <div class="first-col d-flex flex-column justify-content-center align-items-center gap-1">
+                      <div class="for-icons d-flex flex-column justify-content-center align-items-center">
+                        <i class="fa-solid fa-fire-burner fa-2x" style="color: #FB2C36;"></i>
+                      </div>
+                      
+                      <p>Cook Time</p>
+                      <h3 id="cookTime">20 min</h3>
+                    </div>
+
+                    <div class="first-col d-flex flex-column justify-content-center align-items-center gap-1">
+                      <div class="for-icons d-flex flex-column justify-content-center align-items-center">
+                                            <i class="fa-solid fa-users fa-2x" style="color: #2B7FFF;"></i>
+
+                      </div>
+
+
+                      <p>servings</p>
+                      <h3 id="servings">4 people</h3>
+                    </div>
+                  </div>
+
+
+                 </div>
+                  
+                  
+                </div>
+
+
+                <div class="col-12 col-lg-7 mt-3 px-4">
+                  <div class="for-h">
+                    <span class="p" id="heading"> easy</span>
+              <span class="p second" id="headingSecond"> pasta</span>
+                  </div>
+              
+
+              <div class="soup-header d-flex justify-content-between">
+                <div class="header-content">
+                  <h2 id="soupHeader"> Creamy Garlic Shrimp Pasta</h2>
+                <p id="soupDesc"> A rich and silky pasta loaded with garlic butter shrimp and light creamy sauce</p>
+                </div>
+                <div class="soup-icons d-flex gap-1">
+                  <div class="bookmark">
+                       <i class="fa-solid fa-bookmark " style="color: #F54900;"></i>
+
+                  </div>
+                  <div class="share">
+                      <i class="fa-solid fa-share-nodes " style="color: #F54900;"></i>
+
+                  </div>
+                </div>
+              </div>
+
+<ul class="nav nav-underline mb-3" id="pills-tab" role="tablist">
+  <li class="nav-item" role="presentation">
+    <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#first" type="button" role="tab" aria-controls="pills-home" aria-selected="true">
+      <i class="fa-solid fa-list-check" style="color: grey;"></i>
+      Ingredients
+
+    </button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#second" type="button" role="tab" aria-controls="pills-profile" aria-selected="false">
+      <i class="fa-brands fa-leanpub" style="color: grey;"></i>
+      instructions
+
+    </button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#third" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">
+      <i class="fa-brands fa-nutritionix" style="color: grey"></i>
+
+      Nutrition
+
+    </button>
+  </li>
+
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#four" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">
+
+    <i class="fa-solid fa-lightbulb" style="color: grey;"></i>
+    cheif's top
+    </button>
+  </li>
+
+
+
+  
+</ul>
+<div class="tab-content" id="pills-tabContent">
+  <div class="tab-pane fade show active" id="first" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+
+
+<hr>
+<div class="ingerd">
+<div class="ingred-content d-flex gap-2  " >
+<div class="ingred-number d-flex justify-content-center align-items-center flex-column">
+1
+</div>
+<p class="d-flex justify-content-center align-items-center " id="numberOne"> 250g penne pasta</p>
+
+</div>
+
+<div class="ingred-content d-flex gap-2  " >
+<div class="ingred-number d-flex justify-content-center align-items-center flex-column">
+2
+</div>
+<p class="d-flex justify-content-center align-items-center" id="numberTwo">1 small onion, finely chopped </p>
+
+</div>
+
+<div class="ingred-content d-flex gap-2  " >
+<div class="ingred-number d-flex justify-content-center align-items-center flex-column">
+3
+</div>
+<p class="d-flex justify-content-center align-items-center"id="numberThree"> 2 cups tomato sauce</p>
+
+</div>
+
+<div class="ingred-content d-flex gap-2  " >
+<div class="ingred-number d-flex justify-content-center align-items-center flex-column">
+4
+</div>
+<p class="d-flex justify-content-center align-items-center"id="numberFour">2 garlic cloves, crushed </p>
+
+</div>
+
+<div class="ingred-content d-flex gap-2  " >
+<div class="ingred-number d-flex justify-content-center align-items-center flex-column">
+5
+</div>
+<p class="d-flex justify-content-center align-items-center" id="numberFive">3 tablespoons olive oil </p>
+
+</div>
+<div class="ingred-content d-flex gap-2  " >
+<div class="ingred-number d-flex justify-content-center align-items-center flex-column">
+6
+</div>
+<p class="d-flex justify-content-center align-items-center" id="numberSix">grated parmesan cheese for topping </p>
+
+</div>
+
+
+
+
+</div>
+
+<hr>
+
+
+
+
+
+  </div>
+  <div class="tab-pane fade" id="second" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="1">
+
+
+
+
+<hr>
+<div class="ingerd two">
+<div class="ingred-content d-flex gap-2  " >
+<div class="ingred-number big d-flex justify-content-center align-items-center flex-column">
+1
+</div>
+<p class="d-flex justify-content-center align-items-center" id="inNumberOne"> 
+
+  Cook linguine according to package directions. Reserve 1 cup pasta water.
+</p>
+
+</div>
+
+<div class="ingred-content d-flex gap-2  " >
+<div class="ingred-number big d-flex justify-content-center align-items-center flex-column">
+2
+</div>
+<p class="d-flex justify-content-center align-items-center" id="inNumberTwo"> 
+
+  Heat olive oil and 2 tablespoons butter in a large pan. Add garlic and red pepper flakes, cook for 1 minute.
+</p>
+
+</div>
+
+<div class="ingred-content d-flex gap-2  " >
+<div class="ingred-number big d-flex justify-content-center align-items-center flex-column">
+3
+</div>
+<p class="d-flex justify-content-center align-items-center"  id="inNumberThree"> 
+  Add shrimp, cook until pink on both sides, about 3-4 minutes. Remove and set aside.
+</p>
+
+</div>
+
+<div class="ingred-content d-flex gap-2  " >
+<div class="ingred-number big d-flex justify-content-center align-items-center flex-column">
+4
+</div>
+<p class="d-flex justify-content-center align-items-center"  id="inNumberFour">
+  
+Add white wine to pan, simmer for 2 minutes. Add remaining butter and lemon juice.
+
+</p>
+
+</div>
+
+<div class="ingred-content d-flex gap-2  " >
+<div class="ingred-number big d-flex justify-content-center align-items-center flex-column">
+5
+</div>
+<p class="d-flex justify-content-center align-items-center"  id="inNumberFive"> 
+  Return shrimp to pan, add cooked pasta and toss. Add pasta water if needed.
+</p>
+
+</div>
+<div class="ingred-content d-flex gap-2  " >
+<div class="ingred-number big d-flex justify-content-center align-items-center flex-column">
+6
+</div>
+<p class="d-flex justify-content-center align-items-center" id="inNumberSix"> 
+
+  
+Garnish with parsley, lemon zest, and serve immediately.
+</p>
+
+</div>
+
+
+
+
+</div>
+
+<hr>
+
+
+
+
+
+
+
+  </div>
+  <div class="tab-pane fade last" id="third" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="2">
+
+<div class="row g-2 ">
+  <div class="col-md-6 d-flex flex-column gap-3">
+    <div class="nutrition d-flex justify-content-between align-items-center" >
+      <div class="nutrition-content d-flex gap-3 justify-content-center align-items-center  ">
+        <div class="nut-icon justify-content-center align-items-center">
+          <i class="fa-solid fa-fire" style="color: #F54900;"></i>
+        </div>
+        <p>Calories</p>
+      </div>
+      <div class="nutrition number" id="nutNumber1">
+        420Kcal
+      </div>
+
+    </div>
+    <div class="nutrition d-flex justify-content-between align-items-center" >
+      <div class="nutrition-content d-flex gap-3 justify-content-center align-items-center  ">
+        <div class="nut-icon justify-content-center align-items-center">
+          <i class="fa-solid fa-wheat-awn" style="color: #F54900;"></i>
+        </div>
+        <p>Carbohydrates</p>
+      </div>
+      <div class="nutrition number" id="nutNumber2">
+        36g
+      </div>
+
+    </div>
+
+
+    <div class="nutrition d-flex justify-content-between align-items-center" >
+      <div class="nutrition-content d-flex gap-3 justify-content-center align-items-center  ">
+        <div class="nut-icon justify-content-center align-items-center">
+          <i class="fa-solid fa-seedling" style="color: #F54900;"></i>
+        </div>
+        <p>Fiber</p>
+      </div>
+      <div class="nutrition number" id="nutNumber3">
+        4g
+      </div>
+
+    </div>
+  </div>
+
+ <div class="col-md-6 d-flex flex-column gap-3">
+    <div class="nutrition d-flex justify-content-between align-items-center" >
+      <div class="nutrition-content d-flex gap-3 justify-content-center align-items-center  ">
+        <div class="nut-icon justify-content-center align-items-center">
+          <i class="fa-solid fa-dumbbell" style="color: #F54900;"></i>
+        </div>
+        <p>Protien</p>
+      </div>
+      <div class="nutrition number" id="nutNumber4">
+        48g
+      </div>
+
+    </div>
+    <div class="nutrition d-flex justify-content-between align-items-center" >
+      <div class="nutrition-content d-flex gap-3 justify-content-center align-items-center  ">
+        <div class="nut-icon justify-content-center align-items-center">
+          <i class="fa-solid fa-droplet" style="color: #F54900;"></i>
+        </div>
+        <p>fat</p>
+      </div>
+      <div class="nutrition number" id="nutNumber5">
+        22g
+      </div>
+
+    </div>
+
+
+    <div class="nutrition d-flex justify-content-between align-items-center" >
+      <div class="nutrition-content d-flex gap-3 justify-content-center align-items-center  ">
+        <div class="nut-icon justify-content-center align-items-center">
+          <i class="fa-solid fa-cube" style="color: #F54900;"></i>
+        </div>
+        <p>Sodium</p>
+      </div>
+      <div class="nutrition number" id="nutNumber6">
+      1180mg
+      </div>
+
+    </div>
+  </div>
+
+
+
+</div>
+
+
+<hr>
+
+
+
+
+  </div>
+
+
+
+
+  <div class="tab-pane fade last" id="four" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="2">
+
+<div class="row flex-column gap-2 px-3">
+<div class="advice d-flex gap-2">
+  <div class="advice-icon d-flex justify-content-center align-items-center">
+    <i class="fa-solid fa-check" style="color: white;"></i>
+  </div>
+  <p id="advice1">Cut all ingredients before starting to cook</p>
+</div>
+
+<div class="advice d-flex gap-2">
+  <div class="advice-icon d-flex justify-content-center align-items-center">
+    <i class="fa-solid fa-check" style="color: white;"></i>
+  </div>
+  <p id="advice2">Cut all ingredients before starting to cook</p>
+</div>
+<div class="advice d-flex gap-2">
+  <div class="advice-icon d-flex justify-content-center align-items-center">
+    <i class="fa-solid fa-check" style="color: white;"></i>
+  </div>
+  <p id="advice3">Cut all ingredients before starting to cook</p>
+</div>
+<div class="advice d-flex gap-2">
+  <div class="advice-icon d-flex justify-content-center align-items-center">
+    <i class="fa-solid fa-check" style="color: white;"></i>
+  </div>
+  <p id="advice4">Cut all ingredients before starting to cook</p>
+</div>
+</div>
+
+
+
+
+
+<hr>
+
+  </div>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="primary-bt">
+<button class="btn btn-primary mt-5" id="btn">Try another reciepe</button>
+</div>
+
+
+
+
+            </div>
+            </div>
+
+
+
+
+            
+    
+      
+    </div>
+
+        </div>
+    </div>
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+    <script src="./js/main.js"></script>
+     <script src="./js/bootstrap.bundle.min.js"> </script>
+</body>
+</html>
